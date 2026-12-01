@@ -46,7 +46,7 @@ Because the repo is a marketplace, the split costs nothing: add `plugins/<new-na
 
 1. **One job.** If the description needs the word "and" between two jobs, make two skills.
 2. **The description is the trigger.** Write the situations a user is in and the words they would use, then say when not to use the skill and which skill to use instead. Under 1,024 characters, no angle brackets.
-3. **Short.** Aim for 70 lines. The limit is 500. Move long reference material into a `references/` folder inside the skill and name it in the text.
+3. **Short.** Aim for 70 lines. The limit is 500. Move long reference material into a `reference/` folder inside the skill and name it in the text, as `ledewire-playbook` and `ledewire-report-format` do.
 4. **Approval before spending.** Show a priced list and a total, then wait for a yes.
 5. **Cite and be honest about coverage.** Say what was searched and found. Never "nothing exists".
 6. **End with a spend line.**

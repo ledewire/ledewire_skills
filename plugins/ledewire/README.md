@@ -14,12 +14,16 @@ Research with licensed sources you can cite. This plugin connects Claude to Lede
 
 ## Install
 
-In Claude, open Customize, then Plugins, then Discover, and add LedeWire. In Claude Code, run:
+In Claude, open Customize, then Plugins, then Discover, and add LedeWire. Until the directory listing is approved, add it by hand: Customize, Plugins, Add, Add marketplace, then enter `ledewire/ledewire_skills`.
+
+In Claude Code, run these in a terminal:
 
 ```bash
-/plugin marketplace add ledewire/ledewire_skills
-/plugin install ledewire@ledewire-skills
+claude plugin marketplace add ledewire/ledewire_skills
+claude plugin install ledewire@ledewire-skills
 ```
+
+Or type them inside a Claude Code session as `/plugin marketplace add ledewire/ledewire_skills` and `/plugin install ledewire@ledewire-skills`.
 
 ## Use it
 
