@@ -1,0 +1,62 @@
+{
+  "sample": "Fictional sample. The company, outlets, people and figures below are invented to show the format.",
+  "meta": {
+    "kicker": "Industrials · Earnings preview",
+    "type": "Earnings research",
+    "date": "March 2, 2027",
+    "title": "Northfield's guidance leans on a plant the local press says is running late."
+  },
+  "bottom_line": "Management guided to 8% revenue growth on the strength of the new Ridgeway plant reaching full output by the second quarter. Local reporting says hiring there is a quarter behind, and a trade journal reports a supplier dispute the filings do not mention. Moderate confidence: two independent sources, neither confirmed by the company.",
+  "figures": [
+    {"value": "8%", "label": "guided revenue growth"},
+    {"value": "Q2", "label": "Ridgeway full output, per management"},
+    {"value": "310", "label": "Ridgeway hires reported, of 600 planned"}
+  ],
+  "figures_source": "Guidance and the 600 target from the 10-K (S1); hires from the Ridgeway Courier (S3).",
+  "sections": [
+    {
+      "kicker": "Background", "title": "What the print has to show",
+      "blocks": [
+        {"type": "para", "text": "Northfield reports on March 9. The 10-K ties most of this year's growth to Ridgeway, which opened in November (S1). On the last call, management said the plant would reach full output by the second quarter and declined to give a hiring figure (S2)."}
+      ]
+    },
+    {
+      "kicker": "Key points", "title": "What the filings and the call leave out",
+      "rows": [
+        {"label": "Hiring", "heading": "Ridgeway is about half staffed.",
+         "blocks": [{"type": "para", "text": "**Why this is differentiated:** only in local press; not in the filings or on the call. Management said the ramp was on schedule (S2); the Ridgeway Courier reports 310 of a planned 600 hires, citing the county workforce board (S3). A free web search found no other report. If the board's count holds, full output by the second quarter looks unlikely. Watch for a hiring figure or a changed timeline on the call."}],
+         "cite": "S2, S3"},
+        {"label": "Supply", "heading": "A gearbox supplier dispute is not in the risk factors.",
+         "blocks": [{"type": "para", "text": "**Why this is differentiated:** only in trade press, and the 10-K's supplier section does not mention it. Fabrication Weekly reports that Northfield's main gearbox supplier has paused shipments over pricing (S4). Single source: treat as unconfirmed."}],
+         "cite": "S1, S4"}
+      ]
+    },
+    {
+      "kicker": "Context, not differentiated", "title": "Other things we found",
+      "blocks": [{"type": "para", "text": "National outlets covered the plant opening and the guidance (S5). These repeat the company's own account and add nothing the filings do not."}]
+    }
+  ],
+  "watch": ["A hiring number or revised timeline for Ridgeway", "Any mention of the gearbox supplier on the call"],
+  "disagree": ["**Ridgeway ramp.** Management says on schedule (S2); the Courier's hiring count suggests otherwise (S3). We report both."],
+  "sources": [
+    {"group": "Paid via LedeWire · 3 items", "paid": true,
+     "items": [
+       {"title": "S3 · Ridgeway plant hiring lags target, county board says", "outlet": "Ridgeway Courier (fictional)", "date": "Feb 20, 2027", "price": "4¢", "license": "full", "note": "not in filings · local press · date checked in text"},
+       {"title": "S4 · Gearbox maker halts shipments to Northfield", "outlet": "Fabrication Weekly (fictional)", "date": "Feb 25, 2027", "price": "6¢", "license": "partial", "note": "trade press · single source"},
+       {"title": "S5 · Northfield opens Ridgeway plant", "outlet": "National Business Daily (fictional)", "date": "Nov 14, 2026", "price": "5¢", "license": "full", "note": "context only"}
+     ]},
+    {"group": "Free primary",
+     "items": [
+       {"title": "S1 · Northfield Equipment 10-K", "outlet": "SEC EDGAR", "date": "Feb 12, 2027", "license": "public-domain"},
+       {"title": "S2 · Q4 earnings call transcript", "outlet": "Northfield investor relations", "date": "Feb 12, 2027", "license": "free"}
+     ]}
+  ],
+  "verification": [
+    {"item": "Licensing", "status": "S4 is partial use.", "action": "Summarise and quote briefly only. The source pack is personal use only."},
+    {"item": "Not verified", "status": "The supplier dispute rests on one trade report (S4).", "action": "Confirm with the company or a second source before relying on it."},
+    {"item": "Time sensitivity", "status": "Hiring counts are as of Feb 20.", "action": "Recheck before the print."}
+  ],
+  "method": "Read the 10-K and last call first. 18 catalogue queries, one at a time, including plant-town and trade-press searches; 11 items reviewed, 3 bought. Free web search checked for each key point.",
+  "spend": {"line": "15¢ on 3 items. Balance after: $9.85."},
+  "disclaimer": "Research support, not investment advice."
+}

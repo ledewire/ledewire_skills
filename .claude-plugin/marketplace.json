@@ -1,0 +1,14 @@
+{
+  "name": "ledewire-skills",
+  "description": "Research skills and the LedeWire connector for Claude",
+  "owner": {
+    "name": "LedeWire"
+  },
+  "plugins": [
+    {
+      "name": "ledewire",
+      "source": "./plugins/ledewire",
+      "description": "Research with licensed sources you can cite: a quick start, a research playbook, and skills for research briefs, coverage reviews, fact checks and finance."
+    }
+  ]
+}
