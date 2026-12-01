@@ -1,6 +1,6 @@
 ---
 name: finance-earnings-research
-description: Pre-earnings research, or explaining a move after results, on a public company: filings and call transcripts set the targets, then LedeWire's catalogue is searched across local, regional, trade and foreign press for what management has not said. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary earnings question with no such signal. Not for a full company report (use finance-analyst-report) or testing a broader thesis (use finance-thesis-test).
+description: Pre-earnings prep or post-earnings move analysis on a public company: what to watch before the print, what is not in filings or calls, and why the stock moved after results. Filings and call transcripts set the targets, then LedeWire's catalogue is searched across local, regional, trade and foreign press for what management has not said. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary earnings question with no such signal. Not for a full company report (use finance-analyst-report) or testing a broader thesis (use finance-thesis-test).
 ---
 
 # Earnings research

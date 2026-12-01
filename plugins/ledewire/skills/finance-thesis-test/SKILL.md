@@ -1,6 +1,6 @@
 ---
 name: finance-thesis-test
-description: Stress-test an investment thesis on a company or sector by finding evidence that supports it and evidence that contradicts it, grounded in filings and LedeWire's licensed sources, then judging whether the view is differentiated. Use only when the user shares a thesis or view and asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary question about a view with no such signal. Not for writing a full report (use finance-analyst-report), earnings previews (use finance-earnings-research) or requests with no view to test.
+description: Stress-test an investment thesis or stated view on a company or sector by finding evidence for it and against it, grounded in filings and LedeWire's licensed sources, then judging whether the view is differentiated. Use only when the user shares a thesis or view and asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary question about a view with no such signal. Not for writing a full report (use finance-analyst-report), earnings previews (use finance-earnings-research) or requests with no view to test.
 ---
 
 # Thesis test
