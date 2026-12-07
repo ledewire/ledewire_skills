@@ -5,7 +5,7 @@ description: One sentence on what this does. Then "Use only when" followed by th
 
 # Title
 
-One line on the goal and what good looks like. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+One line on the goal and what good looks like. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. Clarify only what changes the output
 
@@ -23,7 +23,7 @@ What free sources to use. Note the open questions.
 
 ## 4. Search the catalogue for the gaps
 
-What to favour for this job. The approval table: title, outlet, date, price, the question it answers. A total. Wait for a yes.
+What to favour for this job. The approval table: title, outlet, date, price, the question it answers. A total. Wait for a yes. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap.
 
 ## 5. Read and work
 

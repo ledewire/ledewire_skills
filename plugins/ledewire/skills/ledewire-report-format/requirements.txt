@@ -1,0 +1,6 @@
+# build_report.py. Playwright is only the PDF path; then run:
+#   python3 -m playwright install chromium
+# LibreOffice is the PDF fallback and is not a pip package.
+# build_source_pack.py uses the Python standard library only.
+python-docx>=1.1.0
+playwright>=1.40.0

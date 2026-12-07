@@ -1,0 +1,14 @@
+{
+  "name": "ledewire",
+  "displayName": "LedeWire",
+  "version": "0.4.0",
+  "description": "Research with licensed sources you can cite. Ground in the primary record (company filings are free), search LedeWire's catalogue, see every price before you spend, and get finished work: research briefs, coverage reviews, fact checks, analyst reports, thesis tests and earnings research.",
+  "author": {
+    "name": "LedeWire"
+  },
+  "homepage": "https://www.ledewire.com",
+  "repository": "https://github.com/ledewire/ledewire_skills",
+  "license": "MIT",
+  "keywords": ["research", "news", "finance", "journalism", "mcp"],
+  "logo": "assets/logo.svg"
+}

@@ -21,15 +21,16 @@ Run `search_content` on that topic from two or three angles, one call at a time.
 
 ## 3. Check the account
 
-Call `get_wallet_balance`.
+Call `get_wallet_balance` first. That is the session check.
 
-- It works: tell the user the balance in dollars.
-- It fails because the user is not signed in: ask them to connect LedeWire in their AI app's connector settings and sign in. In Claude that is Customize, then Connectors. If they have no account, send them to ledewire.com. Do not ask for a password in the chat.
+- It works: the user is already signed in. Tell them the balance in dollars. Do not call `register`.
+- It fails because the user is not signed in: ask them to sign in. The app opens a browser sign-in link (OAuth). They do not need an API key. In Claude that is Customize, then Connectors. If they have no account, send them to ledewire.com. Do not call `register` to create a key, and do not call it at all once a session exists.
+- Do not ask for a password, a token, or an API key in the chat. Never copy, print, or store one.
 - Do not retry in a loop. One failure, one instruction.
 
 ## 4. Fund the wallet only when needed
 
-Only if the user wants to buy something. Work out what their first job will cost from the prices already shown. Call `fund_wallet` with that amount in cents, give them the link, and wait for them to say it is done.
+Only if the user wants to buy something and the balance will not cover it. Work out the amount from the prices already shown, say it in dollars, and ask. Call `fund_wallet` only after they explicitly say yes. Give them the link, and wait for them to say it is done.
 
 If they ask about funding terms, refunds or withdrawals, point them to LedeWire's terms of service. Do not answer from your own knowledge.
 
@@ -42,7 +43,7 @@ Offer the one or two that fit the topic and how they asked. A public company poi
 - Fact check: trace a claim, quote or statistic to the primary record and its first report.
 - Analyst report, thesis test or earnings research: for a company, sector or investment view.
 
-If nothing fits, offer the research brief. Then follow the matching skill. For searching, spending and citing, follow `ledewire-playbook`.
+If nothing fits, offer the research brief. Then follow the matching skill. For searching, spending and citing, follow `ledewire-playbook`, including its session budget: agree a cap, track spend, and stop if the next purchase would pass that cap or the account daily limit.
 
 ## 6. Say how to ask next time
 

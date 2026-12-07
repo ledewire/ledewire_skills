@@ -5,7 +5,7 @@ description: Write a deep, sourced analyst report on a company, sector, theme or
 
 # Analyst report
 
-Produce a report an analyst can trust and defend. Every claim traces to a source. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Produce a report an analyst can trust and defend. Every claim traces to a source. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. Clarify only what changes the report
 
@@ -13,7 +13,7 @@ Ask at most three questions, in one message, and only if the answer would change
 
 - The question the report must answer, or the decision it feeds.
 - The reader and the time horizon.
-- A budget. If none is given, propose one after you see prices.
+- A per-session budget. If none is given, propose one after you see prices and agree it before any purchase. Track spend. If the next item would pass that budget or the account daily cap, stop and ask.
 
 Skip anything the user already said.
 
@@ -31,7 +31,7 @@ Answer what you can from free sources: the filings, statements, official data an
 
 Follow the playbook's search step. Favour what a terminal feed will not already show: specialist and trade reporting, local coverage of the company's footprint, foreign press for overseas exposure, distinct viewpoints. Do not buy a second copy of consensus.
 
-Show the approval table: title, outlet, date, price, the sub-question it touches, and what it adds that the free research lacks. List the free sources already read separately. Propose the smallest set that closes the gaps. Give the total. Wait for a yes.
+Show the approval table: title, outlet, date, price, the sub-question it touches, and what it adds that the free research lacks. List the free sources already read separately. Propose the smallest set that closes the gaps. Give the total. Wait for a yes. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap.
 
 ## 5. Read and extract
 
