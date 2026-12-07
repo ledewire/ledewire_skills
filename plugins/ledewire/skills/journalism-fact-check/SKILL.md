@@ -5,7 +5,7 @@ description: Check a specific claim, quote, statistic or story against the prima
 
 # Fact check
 
-Tell the user whether a claim holds up, how well, and on what evidence. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Tell the user whether a claim holds up, how well, and on what evidence. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. Pin down the claim
 
@@ -25,7 +25,7 @@ Use free sources first, then the catalogue (following the playbook's search step
 - **Contradicting coverage:** reporting that disputes the claim or adds context it leaves out, including local coverage of the place the claim is about.
 - **Corrections and updates:** later corrections, retractions or revised figures.
 
-Show the approval table: title, outlet, date, price, and which part of the claim it checks. Give the total. Wait for a yes. Read each bought item once and save it.
+Show the approval table: title, outlet, date, price, and which part of the claim it checks. Give the total. Wait for a yes. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap. Read each bought item once and save it.
 
 ## 4. Rate each part
 

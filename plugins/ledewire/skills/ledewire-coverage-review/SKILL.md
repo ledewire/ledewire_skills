@@ -1,11 +1,11 @@
 ---
 name: ledewire-coverage-review
-description: Review what has already been published on a story, topic or angle, using the primary record, the open web and LedeWire's licensed sources, and show who covered what, when, and where the gaps are. For journalists checking prior coverage, researchers studying how a topic was covered over time or by region, and communications teams tracking coverage. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary what-has-been-written question with no such signal. Not for breaking news, checking a single claim (use journalism-fact-check), a background brief (use ledewire-research-brief), investment theses (use finance-thesis-test), or writing the piece itself.
+description: Review what has already been published on a story, topic or angle: has anyone covered this, who covered what first, how much has been written, and whether an angle looks original. Use the primary record, the open web and LedeWire's licensed sources to show who covered what, when, and where the gaps are. For journalists checking prior coverage, researchers studying how a topic was covered over time or by region, and communications teams tracking coverage. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary what-has-been-written question with no such signal. Not for breaking news, checking a single claim (use journalism-fact-check), a background brief (use ledewire-research-brief), investment theses (use finance-thesis-test), or writing the piece itself.
 ---
 
 # Coverage review
 
-Show what exists before the user writes, argues or analyses. The quality of coverage matters more than its price. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Show what exists before the user writes, argues or analyses. The quality of coverage matters more than its price. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. Get the purpose
 
@@ -31,7 +31,7 @@ Follow the playbook's search step, including the footprint and, for contested to
 
 For a researcher who needs every article in a set of outlets over a period, for counting or text analysis, buying one at a time is the wrong tool. Say so, and point them to LedeWire's bulk licensing.
 
-Show the approval table with title, outlet, date, price and what it adds, plus the total. Confirm once before buying.
+Show the approval table with title, outlet, date, price and what it adds, plus the total. Confirm once before buying. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap.
 
 ## 5. Map the coverage
 

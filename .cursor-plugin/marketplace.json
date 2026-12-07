@@ -1,0 +1,18 @@
+{
+  "name": "ledewire-skills",
+  "owner": {
+    "name": "LedeWire"
+  },
+  "metadata": {
+    "description": "Research skills and the LedeWire connector",
+    "version": "0.4.0"
+  },
+  "plugins": [
+    {
+      "name": "ledewire",
+      "source": "./plugins/ledewire",
+      "description": "Research with licensed sources you can cite: a quick start, a research playbook, and skills for research briefs, coverage reviews, fact checks and finance.",
+      "logo": "assets/logo.svg"
+    }
+  ]
+}

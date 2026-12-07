@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ledewire": {
+      "type": "http",
+      "url": "https://api.ledewire.com/v1/mcp"
+    }
+  }
+}

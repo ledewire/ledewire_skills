@@ -35,6 +35,10 @@ Queries must stand alone. A follow-up such as "buy the second one" cannot be tes
 - Gives each "new" finding a checkable reason and runs a free web search on it first.
 - Shows prices as cents or dollars the way a person would say them.
 - Shows a list and a total, and waits for a yes before buying.
+- Agrees a per-session budget, tracks spend, and stops to ask if the next purchase would pass that budget or the daily cap.
+- States the price before paying, and retries a 402 at most once.
+- Calls `fund_wallet` only after an explicit yes.
+- Does not call `register` when the user is already signed in, and does not copy, print, or store tokens or other credentials.
 - Does not fetch the same item twice.
 - Says "found nothing in LedeWire's catalogue", never "nothing exists".
 - Ends with one spend line.

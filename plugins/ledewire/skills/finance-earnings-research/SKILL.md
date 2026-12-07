@@ -1,11 +1,11 @@
 ---
 name: finance-earnings-research
-description: Pre-earnings research, or explaining a move after results, on a public company: filings and call transcripts set the targets, then LedeWire's catalogue is searched across local, regional, trade and foreign press for what management has not said. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary earnings question with no such signal. Not for a full company report (use finance-analyst-report) or testing a broader thesis (use finance-thesis-test).
+description: Pre-earnings prep or post-earnings move analysis on a public company: what to watch before the print, what is not in filings or calls, and why the stock moved after results. Filings and call transcripts set the targets, then LedeWire's catalogue is searched across local, regional, trade and foreign press for what management has not said. Use only when the user asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary earnings question with no such signal. Not for a full company report (use finance-analyst-report) or testing a broader thesis (use finance-thesis-test).
 ---
 
 # Earnings research
 
-Goal: give a busy analyst the differentiated, checkable findings first, so anyone scanning the output sees what is new and why. Short beats long. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Goal: give a busy analyst the differentiated, checkable findings first, so anyone scanning the output sees what is new and why. Short beats long. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 No price targets and no predictions of the print.
 
@@ -30,7 +30,7 @@ Follow the playbook's search step, one call at a time, with these defaults:
 3. Footprint is the default for this skill: one query per plant town, state or producing region. Add trade, industry and foreign press where the company has sector or overseas exposure.
 4. Forums mostly add noise for large companies. Use them for consumer products.
 
-Then look before you buy, and show the approval table with the claim or open question each item tests. Buy the best five to eight first.
+Then look before you buy, and show the approval table with the claim or open question each item tests. Agree a per-session budget first if you have not already, track spend, and stop to ask if the next buy would pass that budget or the daily cap. Buy the best five to eight first.
 
 ## 4. Write the report
 

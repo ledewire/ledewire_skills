@@ -5,7 +5,7 @@ description: A sourced background brief on any topic, person, organisation, poli
 
 # Research brief
 
-Get the user up to speed on a subject with a brief they can trust and cite. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Get the user up to speed on a subject with a brief they can trust and cite. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. Clarify only what changes the brief
 
@@ -29,7 +29,7 @@ For a political or contested subject, look deliberately for coverage across pers
 
 ## 4. Search the catalogue for the gaps
 
-Follow the playbook's search step. Favour local, regional, trade and foreign coverage, specialist reporting and the strongest opposing view. Show the approval table: title, outlet, date, price, the question it answers and what it adds. Give the total. Wait for a yes.
+Follow the playbook's search step. Favour local, regional, trade and foreign coverage, specialist reporting and the strongest opposing view. Show the approval table: title, outlet, date, price, the question it answers and what it adds. Give the total. Wait for a yes. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap.
 
 ## 5. Read and write
 

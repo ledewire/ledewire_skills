@@ -40,7 +40,7 @@ python3 scripts/build_report.py report.json --out OUTDIR
 
 This writes a PDF and a Word file. Add `--pdf` or `--docx` for one. The script stops with an error if a required field is missing and warns about paid sources with no licence.
 
-Needs `python-docx`. The PDF uses headless Chromium through Playwright and falls back to LibreOffice if Chromium is missing. If neither works, deliver the Word file and say the PDF could not be built. If the Word library is missing, install it with `pip install python-docx --break-system-packages`.
+Dependencies are in `requirements.txt` in this skill. From this folder: `python3 -m pip install -r requirements.txt`. `build_report.py` needs `python-docx`. The PDF uses headless Chromium through Playwright (`python3 -m playwright install chromium`) and falls back to LibreOffice if Chromium is missing. If neither works, deliver the Word file and say the PDF could not be built. `build_source_pack.py` uses only the Python standard library.
 
 ## 4. Look at it
 
@@ -61,7 +61,7 @@ The text of a paid item is lost once the session moves on, and each re-read is c
 - Partial-use items: write only your own summary and short excerpts. Never keep the full text.
 - Build the pack: `python3 scripts/build_source_pack.py pack.json --out OUTDIR`. It writes one markdown file per source, an `index.md`, a personal-use notice on every file, and a zip.
 - The notice says: personal use only; redistributing violates the terms of service and the licence terms. Point to LedeWire's terms and the item's licence document. Do not restate the terms.
-- Storing and attaching text under these licences follows the default Morgan set; the licence documents themselves have not been read. Flag that to the user if asked.
+- What may be stored or attached is set by each item's licence. Do not assume a default. If the user asks, point them to that licence and to LedeWire's terms of service. Do not restate the terms.
 
 ## 7. Deliver
 

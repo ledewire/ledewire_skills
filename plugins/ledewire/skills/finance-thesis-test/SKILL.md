@@ -1,11 +1,11 @@
 ---
 name: finance-thesis-test
-description: Stress-test an investment thesis on a company or sector by finding evidence that supports it and evidence that contradicts it, grounded in filings and LedeWire's licensed sources, then judging whether the view is differentiated. Use only when the user shares a thesis or view and asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary question about a view with no such signal. Not for writing a full report (use finance-analyst-report), earnings previews (use finance-earnings-research) or requests with no view to test.
+description: Stress-test an investment thesis or stated view on a company or sector by finding evidence for it and against it, grounded in filings and LedeWire's licensed sources, then judging whether the view is differentiated. Use only when the user shares a thesis or view and asks for LedeWire, paid or licensed sources, or when the project instructions say to use LedeWire for research. Do not use for an ordinary question about a view with no such signal. Not for writing a full report (use finance-analyst-report), earnings previews (use finance-earnings-research) or requests with no view to test.
 ---
 
 # Thesis test
 
-Give the user the strongest case against their thesis, taken as seriously as the case for it. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes, and prove what the catalogue added.
+Give the user the strongest case against their thesis, taken as seriously as the case for it. Follow `ledewire-playbook` for the method: ground, search, look before buying, spend only with a yes inside the agreed session budget and the account daily cap, and prove what the catalogue added.
 
 ## 1. State the thesis
 
@@ -22,7 +22,7 @@ Restate it in one or two sentences. List the three to five claims it depends on.
 
 Follow the playbook's search step. Aim each query at an open question: a claim with no primary source, a missing view (especially the opposing one), or depth behind a figure. Search the footprint only if a claim turns on places.
 
-Show the approval table: title, outlet, date, price, the claim it touches, a tag (supports, refutes or context), and what it adds that the free research lacks. Give refuting sources the same priority as supporting ones. Give the total. Wait for a yes.
+Show the approval table: title, outlet, date, price, the claim it touches, a tag (supports, refutes or context), and what it adds that the free research lacks. Give refuting sources the same priority as supporting ones. Give the total. Wait for a yes. Track session spend, and stop to ask if the next item would pass the agreed budget or the daily cap.
 
 ## 4. Read and judge each claim
 

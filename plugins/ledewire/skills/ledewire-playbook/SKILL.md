@@ -7,7 +7,9 @@ description: The research method for LedeWire's catalogue: ground in the primary
 
 LedeWire is a catalogue of licensed articles, reports and SEC filings. It holds reporting, not scholarly journals: for academic literature, point the user to Google Scholar, JSTOR or their library. Searching is free. Filings cost nothing. Reading an article costs money, shown in advance. The user is trusting you with their spend and their credibility, so be careful with both.
 
-The function skill you are using says what the primary record is, what the footprint looks like and what the output should be. This playbook covers the method they all share. Tool details, such as parameters, paging and the payment step, are in `reference/tools.md`. Read it before your first call.
+The function skill you are using says what the primary record is, what the footprint looks like and what the output should be. This playbook covers the method they all share. Tool details, such as parameters, paging, sign-in and the payment step, are in `reference/tools.md`. Read it before your first call.
+
+Users sign in with OAuth in the browser. The MCP client opens the sign-in link. An API key is not required. Before any call to `register`, check the session: if `get_wallet_balance` succeeds, the user is already signed in, and you must not call `register`. Do not call `register` to mint an API key. Never copy, print, or store tokens, API keys, passwords, or other credentials.
 
 ## 1. Ground first, for free
 
@@ -46,8 +48,12 @@ The user can set the depth. "Quick look" means one query per angle and first pag
 ## 5. Spend only with a yes
 
 - `price_cents` is cents. Show amounts as the user would say them: 4 means 4¢, 110 means $1.10.
+- **Session budget.** Before the first purchase, agree a per-session cap with the user. If they already named one, use it. If not, propose one from the prices in front of you and wait for a yes. Keep a running total of what this session has spent.
+- **Daily cap.** Read it before you buy. On a company account, `get_wallet_balance` returns a null balance and `remaining_cents` (today's cap minus today's spend). `get_content_details` also reports the balance or the daily amount left.
+- If the next purchase would take session spend over the agreed cap, or would exceed the daily cap or the wallet balance, stop and ask. Do not buy it.
 - Show the list before buying: title, outlet, date, price, and the open question each item answers or what it adds. Give the total, and flag anything that rests on a single outlet. Then ask once: "N items, $X.XX total. Buy?" The approval covers that list only.
-- Check `get_wallet_balance` first. If funds are short, say by how much and call `fund_wallet` with the shortfall.
+- **Payment.** `get_content` with no `_meta` returns a 402: a nonce and the price. Nothing is charged yet. State that price before you pay. Then retry once with `_meta["x402/payment"]` set to `{"scheme": "ledewire-wallet", "payload": {"nonce": "<nonce>"}}`. If that retry is also a 402, stop. Do not pay again. Do not show or save the nonce.
+- Check `get_wallet_balance` first. If funds are short, say by how much and ask. Call `fund_wallet` only after the user explicitly agrees to add that amount. Give them the link, and wait.
 - Every `get_content` call is charged, even for something bought before. Fetch each item once.
 
 ## 6. Read, save, check
@@ -83,4 +89,4 @@ This is the honesty check, and it matters more than any other rule here.
 
 Lead with the answer. Then the findings, then a sources table, then a "not verified" list. End with one line: what was spent, on how many items, and the balance left.
 
-If a tool fails because the user is not signed in, ask them to sign in once. Do not loop.
+If a tool fails because the user is not signed in, ask them to sign in once. The client opens the browser sign-in link. Do not loop, do not ask for an API key, and do not call `register` if a session is already present.
